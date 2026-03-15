@@ -1,0 +1,74 @@
+{
+  "businessName": "TURN STYLE SALON",
+  "industry": "Hair and Beauty Salon",
+  "location": "HSR Layout, Bengaluru, India",
+  "address": "27th Main Road, Sector 1, HSR Layout, Bengaluru, Karnataka 560102",
+  "phone": "+91 8971676928",
+  "email": "hello@turnstylesalon.in",
+  "workingHours": [
+    "Monday - Friday: 10:00 AM - 8:30 PM",
+    "Saturday - Sunday: 9:00 AM - 9:00 PM"
+  ],
+  "heroHeadline": "Premium Hair & Beauty Experience in Bangalore",
+  "heroSubheadline": "Hair Styling • Makeup • Grooming",
+  "whatsappMessage": "Hello, I want to book an appointment at Turn Style Salon.",
+  "mapEmbedUrl": "https://www.google.com/maps?q=HSR%20Layout%20Bengaluru&z=14&output=embed",
+  "offer": {
+    "title": "Luxury Hair Ritual Package",
+    "description": "Book a haircut with signature styling and receive a complimentary hair spa upgrade on weekday appointments.",
+    "badge": "Weekday Exclusive",
+    "cta": "Reserve Your Glow-Up"
+  },
+  "galleryImages": [
+    {
+      "title": "Silk Finish Transformation",
+      "category": "Hair Transformation",
+      "image": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "title": "Bridal Glam Detailing",
+      "category": "Bridal Makeup",
+      "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "title": "Signature Styling Lounge",
+      "category": "Salon Interior",
+      "image": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "title": "Radiance Skin Results",
+      "category": "Customer Results",
+      "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "title": "Dimensional Hair Color",
+      "category": "Hair Coloring",
+      "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "title": "Event Makeup Finish",
+      "category": "Party Makeup",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Aishwarya Nair",
+      "role": "Bride-to-be",
+      "quote": "Turn Style Salon made me feel camera-ready from the trial to the final bridal look. Every detail felt elevated.",
+      "rating": 5
+    },
+    {
+      "name": "Rahul Menon",
+      "role": "Regular Client",
+      "quote": "The stylists really understand face shape and finish. I went in for a haircut and left with a complete premium grooming experience.",
+      "rating": 5
+    },
+    {
+      "name": "Sneha Rao",
+      "role": "Hair Spa Client",
+      "quote": "The salon atmosphere is beautiful, calm, and polished. My keratin treatment result looked smooth, glossy, and natural.",
+      "rating": 5
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-white/10;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-salon-ink font-body text-salon-paper antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(244, 63, 94, 0.12), transparent 25%),
+      radial-gradient(circle at bottom right, rgba(248, 212, 157, 0.12), transparent 24%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+
+  input,
+  textarea,
+  select {
+    @apply outline-none;
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10;
+  }
+
+  .glass-panel {
+    @apply rounded-[32px] border border-white/10 bg-white/5 backdrop-blur-xl;
+  }
+
+  .section-kicker {
+    @apply text-xs font-semibold uppercase tracking-[0.35em] text-salon-gold;
+  }
+
+  .section-title {
+    @apply mt-4 max-w-2xl text-4xl font-semibold leading-tight text-white md:text-5xl;
+  }
+
+  .section-copy {
+    @apply mt-4 max-w-2xl text-base leading-7 text-salon-mist;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-salon-accent px-6 py-3 text-sm font-semibold text-white shadow-soft transition duration-300 hover:-translate-y-0.5 hover:bg-rose-500;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:border-salon-gold/60 hover:bg-white/10;
+  }
+}
